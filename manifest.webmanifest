@@ -1,0 +1,24 @@
+{
+  "name": "Dobsy Pest Inspection",
+  "short_name": "Dobsy Inspect",
+  "description": "Dobsy Pest Control Services mobile inspection checklist",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#F3F3F3",
+  "theme_color": "#1F6EA9",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
