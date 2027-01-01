@@ -1,0 +1,8 @@
+1. Upload long-term-agreement.html to the ROOT of Slimphobia/Dobsy-Customer-App. Your dobsy-logo.jpg is already in that repository.
+2. Open index.html and click Edit (pencil icon).
+3. Find: <a class="btn secondary" href="#request" id="agreement">Long-Term Agreement</a>
+4. Replace with: <a class="btn secondary" href="long-term-agreement.html" id="agreement">Long-Term Agreement</a>
+5. IMPORTANT: Find and remove this existing JavaScript listener, otherwise clicking the button will still prefill the regular request form before navigation:
+   document.getElementById('agreement').addEventListener('click',()=>{document.querySelector('[name="details"]').value='I would like to enquire about a long-term pest control agreement. '});
+6. Commit changes. Open https://slimphobia.github.io/Dobsy-Customer-App/ and test the Long-Term Agreement button.
+NOTE: The 25% discount interpretation and contract terms should be checked against Dobsy's actual commercial offer and reviewed before customers sign.
